@@ -1,0 +1,39 @@
+{% extends "base.html" %} {% block content %}
+<div class="text-center p-5 rounded-4 shadow-lg hero-section">
+  <h1 class="display-3 fw-bold mb-4 text-dark">Welcome to Smart Store</h1>
+  <p class="lead mb-5 text-secondary">
+    Experience the future of shopping with our personalized recommendation
+    engine.
+  </p>
+
+  <div id="welcome-action">
+    <button
+      onclick="login()"
+      class="btn btn-primary btn-lg px-5 rounded-pill shadow"
+    >
+      Sign In to Start
+    </button>
+  </div>
+
+  <div class="row mt-5 g-4">
+    <div class="col-md-4">
+      <div class="p-3">
+        <h3>Smart Discovery</h3>
+        <p>Find products tailored just for you.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="p-3">
+        <h3>Real-time Data</h3>
+        <p>Analyze thousands of interactions instantly.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="p-3">
+        <h3>Easy Checkout</h3>
+        <p>Manage your cart with a seamless interface.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

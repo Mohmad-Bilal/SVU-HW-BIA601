@@ -1,0 +1,35 @@
+{% extends "base.html" %} {% block content %}
+<div class="row">
+  <div class="col-lg-8 mb-4">
+    <div class="card shadow-lg card-glass border-0">
+      <div class="card-header bg-white py-3">
+        <h3 class="mb-0 text-dark fw-bold">Your Shopping Cart</h3>
+      </div>
+      <div class="card-body">
+        <div id="cart-items" class="table-responsive"></div>
+        <hr />
+        <div class="d-flex justify-content-between align-items-center mt-4">
+          <h4 class="text-dark">Total Amount:</h4>
+          <h4 class="text-primary fw-bold">$<span id="cart-total">0</span></h4>
+        </div>
+        <button class="btn btn-success w-100 mt-3 rounded-pill py-2 fw-bold">
+          Checkout Now
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-lg-4">
+    <div class="card shadow-lg card-glass border-0">
+      <div class="card-header bg-primary text-white py-3">
+        <h4 class="mb-0 fw-bold text-center">Picked For You 🎯</h4>
+      </div>
+      <div class="card-body" id="recommendations-container">
+        <div class="text-center text-muted p-4">
+          Please sign in to see your personalized recommendations.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
